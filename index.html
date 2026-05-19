@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday NIKHIL REDDY! 🎉</title>
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;500;700;900&display=swap" rel="stylesheet">
+
+    <!-- GSAP for Animations -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+
+    <!-- Canvas Confetti for Fireworks -->
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+</head>
+
+<body>
+    <!-- Custom Cursor -->
+    <div id="cursor-trail"></div>
+
+    <!-- Background Music -->
+    <audio id="bg-music" loop>
+        <!-- Add your audio file here -->
+        <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+    </audio>
+    <button id="music-btn" class="glass-btn">🎵 Play Music</button>
+
+    <!-- Loader Screen -->
+    <div id="loader">
+        <div class="loader-content">
+            <div class="glowing-ring"></div>
+            <p>Preparing the Magic...</p>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="screen">
+            <!-- Particles Canvas -->
+            <canvas id="particles-canvas"></canvas>
+
+            <div class="hero-content z-index-10">
+                <h1 class="main-title neon-text gs-reveal">HAPPY BIRTHDAY<br><span class="highlight">RAA  MAMA</span>
+                </h1>
+
+                <div class="scroll-indicator gs-reveal">
+                    <p>Scroll Down</p>
+                    <div class="arrow">↓</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Memory Timeline / Quotes -->
+        <section id="memories" class="screen">
+            <h2 class="section-title neon-text gs-fade">The Journey</h2>
+
+            <div class="cards-container">
+                <div class="glass-card memory-card gs-slide-up">
+                    <div class="card-glow"></div>
+                    <div class="memory-img-wrapper">
+                        <img src="1769889710659.jpg.jpeg" alt="Memory" class="memory-img">
+                    </div>
+                    <h3>To the best bro! 🚀</h3>
+                    <p>Manam bike paina thirigina days... chill ayina crazy nights... aa racha, we created memories for
+                        a lifetime ra mama!</p>
+                </div>
+
+                <div class="glass-card memory-card gs-slide-up">
+                    <div class="card-glow"></div>
+                    <div class="memory-img-wrapper">
+                        <img src="image.png" alt="Memory" class="memory-img">
+                    </div>
+                    <h3>Inside Jokes 😂</h3>
+                    <p>Mandhu kotti manam chesina overaction, evaru em anukunna mana pichi pichi muchatlu... ivala
+                        matram grand party ivvalsinde!</p>
+                </div>
+
+                <div class="glass-card memory-card gs-slide-up">
+                    <div class="card-glow"></div>
+                    <div class="memory-img-wrapper">
+                        <img src="image copy.png" alt="Memory" class="memory-img">
+                    </div>
+                    <h3>Why You're Special 🌟</h3>
+                    <p>Because nobody else can tolerate my nonsense quite like you do. You are always there for me.
+                        Here's to more adventures!</p>
+                </div>
+
+                <div class="glass-card memory-card gs-slide-up">
+                    <div class="card-glow"></div>
+                    <div class="memory-img-wrapper">
+                        <img src="image copy 2.png" alt="Memory" class="memory-img">
+                    </div>
+                    <h3>College Days 🎓</h3>
+                    <p>mana college days asal manam marchipomu raaa.........</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Interactive Surprise Box -->
+        <section id="surprise" class="screen">
+            <h2 class="section-title neon-text gs-fade">A Special Gift For You</h2>
+
+            <div class="gift-container gs-scale">
+                <div id="gift-box" class="gift-box">
+                    <div class="gift-lid">🎁</div>
+                    <div class="gift-body"></div>
+                </div>
+
+                <div id="surprise-message" class="glass-card hidden">
+                    <h3 class="neon-text-pink">Surprise! 🎉</h3>
+                    <p>Happy birthday ra mama...eroju nuv maku dhuranga unaa.... nuv epudu ma manusuku dhagaraga untav
+                        ra...gatiga kastapadi.. full fill your dreams ra..germeny ni dhuneyyi......i am allways there
+                        for you in any situations ..one again HAPPY BIRTHDAY RA pukaaaa</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Birthday Boy Section -->
+        <section id="birthday-boy" class="screen">
+            <h2 class="section-title neon-text gs-fade">The Man of the Hour 👑</h2>
+            <div class="hero-image-container glass-card gs-pop">
+                <div class="card-glow"></div>
+                <img src="image copy 3.png" alt="Birthday Boy" class="birthday-boy-img">
+            </div>
+        </section>
+
+        <!-- Final Celebration -->
+        <section id="finale" class="screen">
+            <div class="finale-content">
+                <h1 class="huge-title neon-text-gold gs-finale">Love You Bro ❤️</h1>
+                <p class="funny-large-text gs-finale">chusindhi sal gani ..oo 2000 kotu ni peru chepukoni dawath
+                    chesukunta......... 🍻😂</p>
+                <button id="celebrate-btn" class="glass-btn gs-finale">Trigger the Fireworks 🎇</button>
+            </div>
+        </section>
+    </main>
+
+    <!-- Funny Footer -->
+    <footer class="funny-footer">
+        <p>Have a blast on your special day!</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
